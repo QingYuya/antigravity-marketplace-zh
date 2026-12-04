@@ -8,6 +8,24 @@
 
 ---
 
+## 界面预览
+
+### 中文插件市场主页（精选推荐 + 分类筛选 + 双语卡片）
+
+![中文插件市场主页](./docs/screenshots/marketplace-dark.png)
+
+### 中文关键词实时检索（中英双语对照）
+
+![中文关键词搜索筛选](./docs/screenshots/search-filter.png)
+
+### 本地已安装插件管理 & 粘贴英文快速翻译收录
+
+| 本地已安装插件管理 | 粘贴英文快速翻译 / 收录新插件 |
+| :---: | :---: |
+| ![本地已安装插件](./docs/screenshots/installed-tab.png) | ![快速翻译与收录弹窗](./docs/screenshots/translator-modal.png) |
+
+---
+
 ## 为什么需要这个插件？
 
 即使对 Antigravity 桌面客户端做了界面汉化，原生 `Customizations / Marketplace` 页面中的插件名称、分类与简介仍来自云端英文目录，日常寻找插件非常不便。

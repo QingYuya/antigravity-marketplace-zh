@@ -8,6 +8,24 @@ An official-spec **MCP App (SEP-1865)** plugin for **Google Antigravity** that p
 
 ---
 
+## Screenshots
+
+### Chinese Plugin Marketplace Home (Featured Spotlight, Categories & Bilingual Cards)
+
+![Marketplace Home](./docs/screenshots/marketplace-dark.png)
+
+### Instant Bilingual Search & Filtering
+
+![Search & Filter](./docs/screenshots/search-filter.png)
+
+### Installed Plugins Manager & Quick Translate / Add Modal
+
+| Installed Plugins Manager | Quick Translate / Add New Plugin |
+| :---: | :---: |
+| ![Installed Plugins](./docs/screenshots/installed-tab.png) | ![Quick Translator Modal](./docs/screenshots/translator-modal.png) |
+
+---
+
 ## Why This Plugin?
 
 Even when Antigravity's local UI is localized, the built-in `Customizations / Marketplace` catalog fetches English plugin metadata dynamically from remote servers. Furthermore, official Antigravity plugins run in isolated sandboxes and cannot inject scripts into the host's native UI.
