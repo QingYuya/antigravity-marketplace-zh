@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)"/>
+  <text x="42" y="62" font-family="system-ui, -apple-system, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" fill="#FFFFFF" text-anchor="middle">译</text>
+  <path d="M68 42 H98 M83 34 V42 M73 42 C75 56 85 65 96 71 M93 42 C90 55 81 65 69 71" stroke="#E0E7FF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="30" y="80" width="68" height="18" rx="9" fill="rgba(255,255,255,0.2)"/>
+  <text x="64" y="93" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">PLUGINS</text>
+</svg>
